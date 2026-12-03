@@ -30,20 +30,30 @@ void product_range() {
     (void)acc;
 }
 
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
+void is_even() {
+    int n = 256;
+    bool even = (n % 2 == 0);
+    (void)even;
+}
+
 extern "C" int misty_kite();
-extern "C" void ivory_marble();
-extern "C" void subtle_ember();
-extern "C" void brisk_hollow();
-extern "C" void still_beacon();
+extern "C" void lunar_orbit();
+extern "C" void quiet_prism();
 
 int main() {
     count_zeros();
     sum_odds();
     pick_max();
     product_range();
-    ivory_marble();
-    subtle_ember();
-    brisk_hollow();
-    still_beacon();
+    square_value();
+    is_even();
+    lunar_orbit();
+    quiet_prism();
     return misty_kite();
 }
